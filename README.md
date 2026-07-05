@@ -17,7 +17,7 @@ Join the conversation, get support, etc on [stocksight Slack](https://join.slack
 
 
 ## Requirements
-- Python 3.x
+- Python 3.10+
 - Elasticsearch 5.x
 - Kibana 5.x
 - elasticsearch python module
@@ -28,6 +28,7 @@ Join the conversation, get support, etc on [stocksight Slack](https://join.slack
 - textblob python module
 - vaderSentiment python module
 - newspaper3k python module
+- openbb-mcp-server python module
 
 ### Download
 
@@ -73,6 +74,10 @@ docker-compose build && docker-compose up
 2) Install python nltk data
 
 `python -c "import nltk; nltk.download('punkt'); nltk.download('stopwords')"`
+
+3) (Optional) Run the OpenBB MCP server to give LLM agents access to OpenBB Platform's market data endpoints
+
+`openbb-mcp`
 
 
 ## How to use
